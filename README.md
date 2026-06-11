@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Jaehyuk Jang 👋
 
-<!--
-**jaehyukjang/jaehyukjang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Engineer** building modern data platforms on AWS.
 
-Here are some ideas to get you started:
+7+ years in data engineering, currently leading a DE team at a fintech company serving 9M+ users in India. Focused on platform modernization, cost optimization, and data governance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Work With
+
+**Data Processing:** Spark, Flink, dbt
+**Streaming & CDC:** Debezium, Kafka, Kinesis, NiFi
+**Storage:** S3, Athena, Iceberg
+**Orchestration:** Airflow
+**Infra:** Docker, Jenkins, CloudFormation, Lake Formation
+**Cloud:** AWS
+
+## Recent Work
+
+- Migrated batch pipelines to CDC-based Iceberg architecture (data freshness: 24h → 1.5h)
+- Platform cost optimization saving ~$424K/year across storage, compute, and query layers
+- Designed data access control with Lake Formation + automated PII workflows
+- Built and operated 300+ table CDC pipelines with automated validation
+
+## Writing
+
+- [CDC가 데이터 플랫폼을 바꾸는 방식: CDC-based Incremental Replication](https://blog.afinit.com)
+- [CDC 파이프라인을 Debezium과 Flink로 재설계한 이유](https://blog.afinit.com)
+- [NiFi에서 Apache Flink로, 실시간 SMS 파이프라인 개선기](https://blog.balancehero.com)
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jaehyuk--jang-0A66C2?logo=linkedin)](https://linkedin.com/in/jaehyuk-jang-bab185178)
+[![Email](https://img.shields.io/badge/Email-jjhyuk92@gmail.com-EA4335?logo=gmail)](mailto:jjhyuk92@gmail.com)
